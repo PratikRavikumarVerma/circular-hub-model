@@ -64,7 +64,3 @@ exceeds its capacity, and that runs are reproducible.
 - With early sourcing, projects store material on site at no cost.
 - Hub transport includes material that is later recycled unused.
 - Adoption depends only on past fill rates, not on price, regulation or trust.
-
-## Acknowledgement
-
-Developed with AI assistance (Claude).
